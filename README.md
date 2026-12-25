@@ -2,6 +2,8 @@
 
 ### [Visit my portfolio](https://ikapil06.github.io) and ask it a question
 
+**I'm open to work:** data scientist and data analyst roles, and freelance projects. [Email me](mailto:ikapilkumar06@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/kapil-kumar0601/).
+
 I'm a data analyst at Infigonia, where I build NLP systems, reports and dashboards for healthcare and marketing teams. My portfolio has a small search engine that answers questions about me by quoting the page, plus demos of the projects below.
 
 [LinkedIn](https://www.linkedin.com/in/kapil-kumar0601/) &nbsp;·&nbsp; [Email](mailto:ikapilkumar06@gmail.com) &nbsp;·&nbsp; [Kaggle](https://kaggle.com/ikapil06) &nbsp;·&nbsp; [X](https://x.com/data_kapil)
